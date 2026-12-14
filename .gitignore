@@ -1,0 +1,5 @@
+
+.env
+nginx-conf/*.key
+
+nginx-conf/maksym-buian.crt
